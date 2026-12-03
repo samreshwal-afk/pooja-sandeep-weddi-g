@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102f27">
+<title>Pooja & Sandeep | Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#102f27;--forest2:#1b493a;--gold:#c5a56a;--goldlight:#ead7a8;--cream:#f7f0df;--ink:#493d2b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:"Cormorant Garamond",serif;background:radial-gradient(ellipse at 50% 0%,#42624c 0%,transparent 48%),linear-gradient(145deg,#0c241e,#1c4536 55%,#0b211b);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:radial-gradient(#e8d5a7 .7px,transparent .7px);background-size:18px 18px}
+.ambient{position:fixed;border-radius:50%;width:280px;height:280px;filter:blur(65px);opacity:.23;pointer-events:none;background:#d4b878;animation:ambient 10s ease-in-out infinite alternate}.a1{top:-120px;left:-80px}.a2{right:-120px;bottom:-110px;animation-delay:2s}
+@keyframes ambient{to{transform:translate(45px,35px) scale(1.18);opacity:.38}}
+.wrap{position:relative;z-index:1;max-width:960px;margin:28px auto;padding:18px}
+.invite{position:relative;overflow:hidden;border:1px solid #c5a56a;border-radius:8px;padding:12px;background:linear-gradient(145deg,rgba(248,241,224,.98),rgba(231,218,187,.97));box-shadow:0 35px 90px #0008,0 0 0 5px #c5a56a22,0 0 45px #d4b87820;transform-style:preserve-3d}
+.invite:before{content:"";position:absolute;inset:12px;border:1px solid #b99659;border-radius:5px;pointer-events:none;z-index:3}
+.arch{position:absolute;left:50%;top:24px;transform:translateX(-50%);width:min(76%,650px);height:280px;border:2px solid #b99860;border-bottom:0;border-radius:50% 50% 0 0/42% 42% 0 0;opacity:.22;box-shadow:inset 0 0 25px #b9986040,0 0 22px #b9986030;pointer-events:none}
+.arch:before{content:"";position:absolute;inset:12px 12px 0;border:1px solid #b99860;border-bottom:0;border-radius:50% 50% 0 0/42% 42% 0 0}
+.arch:after{content:"✧  ❦  ✧";position:absolute;top:12px;left:0;right:0;text-align:center;color:#9b7844;font-size:24px;letter-spacing:12px}
+.vine{position:absolute;top:0;bottom:0;width:62px;opacity:.55;pointer-events:none;color:#9d895b;font-size:28px;display:flex;flex-direction:column;justify-content:space-around;align-items:center;text-shadow:0 2px 5px #fff8}.vine.left{left:13px}.vine.right{right:13px}
+.vine span{filter:drop-shadow(0 4px 3px #6b583c30);transform:rotate(-18deg)}.vine.right span{transform:rotate(18deg)}
+.topline{position:relative;z-index:2;text-align:center;margin:34px 18px 0;font:11px Cinzel,serif;letter-spacing:4px;color:#947344}
+.pages{position:relative;z-index:2;min-height:570px;perspective:1200px}
+.page{display:none;min-height:570px;padding:58px 42px 36px;text-align:center;transform-style:preserve-3d}
+.page.active{display:flex;flex-direction:column;justify-content:center;align-items:center;animation:royalIn .9s cubic-bezier(.2,.78,.2,1) both}
+@keyframes royalIn{0%{opacity:0;transform:rotateY(-9deg) translateY(24px) scale(.97);filter:blur(4px)}100%{opacity:1;transform:none;filter:blur(0)}}
+.eyebrow,.caps{font:11px Cinzel,serif;letter-spacing:3px;color:#98794a;text-transform:uppercase}
+.script{font-family:"Great Vibes",cursive;color:#8d6a38;font-weight:400}
+h1,h2,h3{font-family:Cinzel,serif;font-weight:500;color:#765a31}
+h1{font-size:clamp(38px,7vw,70px);line-height:1.1;margin:16px 0}
+h2{font-size:clamp(24px,4vw,35px);letter-spacing:2px;margin:14px 0}
+p{font-size:21px;line-height:1.45;margin:8px 0;color:#65563e}
+.names{font-size:clamp(44px,8vw,78px);line-height:1.12;margin:8px 0}
+.quote{font-size:clamp(27px,5vw,43px);line-height:1.35;margin:28px auto}
+.ornament{color:#a2824d;font-size:26px;letter-spacing:10px;margin:13px 0}
+.event-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;width:min(100%,680px);margin:22px auto}
+.event{padding:22px 12px;border:1px solid #c4a66e;background:linear-gradient(145deg,#fffaf0d9,#e8d9b9c9);box-shadow:inset 0 0 20px #c4a66e22,0 10px 20px #79613a18;transition:transform .35s,box-shadow .35s;transform:translateZ(12px)}
+.event:hover{transform:translateY(-5px) translateZ(22px);box-shadow:0 16px 28px #79613a25}
+.event h3{font-size:16px;letter-spacing:2px;margin:0 0 9px}.event p{font-size:19px;margin:4px}.time{font:11px Cinzel,serif;letter-spacing:1px;color:#9a7845;margin-top:10px}
+.venue{font-size:clamp(25px,5vw,40px);line-height:1.35;margin:14px 0}
+.map{width:min(100%,620px);height:215px;padding:5px;border:1px solid #c5a56a;background:#fff8e9;box-shadow:0 12px 24px #59452b22;margin:14px auto}.map iframe{width:100%;height:100%;border:0}
+.controls{position:relative;z-index:4;display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;padding:12px 15px 26px}
+button{cursor:pointer;border:1px solid #a98a55;border-radius:30px;padding:12px 18px;background:linear-gradient(145deg,#fffaf0,#e5d2a7);color:#6d542f;font:11px Cinzel,serif;letter-spacing:1px;box-shadow:0 5px 0 #b3945d55,0 10px 20px #57442a20;transition:.25s}
+button:hover{transform:translateY(-3px);box-shadow:0 8px 0 #b3945d44,0 15px 24px #57442a25}
+#counter{font:11px Cinzel,serif;letter-spacing:2px;color:#9a8057;min-width:55px;text-align:center}
+.footer{text-align:center;padding:0 10px 20px;font:10px Cinzel,serif;letter-spacing:2px;color:#a48c60}
+.petal{position:fixed;z-index:5;top:-35px;pointer-events:none;color:#cda9a0;text-shadow:0 2px 6px #fff8;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(var(--drift),110vh) rotate(600deg);opacity:.12}}
+.spark{position:absolute;width:5px;height:5px;border-radius:50%;background:#f0d99e;box-shadow:0 0 12px 4px #d6b979;animation:twinkle 2.4s infinite;pointer-events:none;z-index:2}
+@keyframes twinkle{50%{opacity:.18;transform:scale(.45)}}
+@media(max-width:600px){.wrap{padding:10px;margin:8px auto}.invite{padding:8px}.invite:before{inset:9px}.pages,.page{min-height:570px}.page{padding:54px 24px 30px}.vine{width:28px;font-size:18px}.topline{font-size:9px;letter-spacing:2px}.event-grid{gap:9px}.event{padding:15px 7px}.event p{font-size:17px}.map{height:185px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div>
+<div class="wrap"><main class="invite">
+ <div class="arch"></div>
+ <div class="vine left"><span>❀</span><span>❧</span><span>✿</span><span>❧</span><span>❀</span></div>
+ <div class="vine right"><span>❀</span><span>❧</span><span>✿</span><span>❧</span><span>❀</span></div>
+ <div class="topline">WITH THE BLESSINGS OF THE ALMIGHTY</div>
+ <div class="pages">
+  <section class="page active"><div class="eyebrow">A celebration of love & togetherness</div><div class="ornament">✧ ❀ ✧</div><p class="quote script">Santaa ke kaasaj aap khalova,<br>herr kamm Karaavan daya Raam.</p><div class="ornament">❦</div><p>With joy in our hearts,</p><h1 class="script">You are invited</h1><p>to celebrate a beautiful new beginning</p><div class="caps">PLEASE JOIN US</div></section>
+  <section class="page"><div class="eyebrow">Together with our families</div><div class="ornament">✧ ❀ ✧</div><div class="script names">Pooja Kaur</div><div class="caps">with</div><div class="script names">Sandeep Singh</div><div class="ornament">❦</div><div class="caps">INVITE YOU TO SHARE IN OUR JOY</div><h2>Wedding Celebration</h2><p>With the blessings and love of</p><p>Vijor Singh · Rajkumar Kour</p><p>Sandeep Singh · Gurmeet Singh · Soni Kour</p></section>
+  <section class="page"><div class="eyebrow">The celebrations</div><h2>Wedding Program</h2><div class="ornament">✧ ❀ ✧</div><div class="event-grid"><article class="event"><h3>Haldi</h3><p>Thursday</p><p>10 December 2026</p><div class="time">10:00 AM</div></article><article class="event"><h3>Paath Sahibli</h3><p>Friday</p><p>11 December 2026</p><div class="time">7:00 PM</div></article></div><div class="caps">MOMENTS TO CHERISH FOREVER</div></section>
+  <section class="page"><div class="eyebrow">The festivities continue</div><h2>With love & celebration</h2><div class="ornament">✧ ❀ ✧</div><div class="event-grid"><article class="event"><h3>Mehndi Party</h3><p>Saturday</p><p>12 December 2026</p><div class="time">7:00 PM</div></article><article class="event"><h3>Anand Karraj</h3><p>Sunday</p><p>13 December 2026</p><div class="time">12:00 PM</div></article></div><p class="script" style="font-size:38px">Your presence is our blessing</p></section>
+  <section class="page"><div class="eyebrow">We look forward to welcoming you</div><h2>Wedding Venue</h2><div class="ornament">✧ ❀ ✧</div><div class="script venue">Gurudwara Punjabi Colony<br>Ulhasnagar - 3</div><div class="map"><iframe title="Map to Gurudwara Punjabi Colony, Ulhasnagar" loading="lazy" src="https://www.google.com/maps?q=Gurudwara%20Punjabi%20Colony%2C%20Ulhasnagar%203&output=embed"></iframe></div><p>Baraat (Wedding Procession) is arriving from<br><strong>Tilak Vihar, Delhi</strong></p><div class="ornament">❦</div><p class="script" style="font-size:36px">See you there!</p></section>
+ </div>
+ <div class="controls"><button id="prev">← Previous</button><span id="counter">1 / 5</span><button id="next">Next →</button><button id="music" aria-pressed="false">♫ Play soft music</button></div>
+ <div class="footer">MADE WITH LOVE · POOJA & SANDEEP</div>
+</main></div>
+<script>
+const pages=[...document.querySelectorAll('.page')];let current=0;const counter=document.getElementById('counter');
+function petals(n=8){for(let i=0;i<n;i++){let e=document.createElement('span');e.className='petal';e.textContent=['✿','❀','✽'][Math.floor(Math.random()*3)];e.style.left=Math.random()*100+'vw';e.style.fontSize=12+Math.random()*15+'px';e.style.setProperty('--drift',(Math.random()*170-85)+'px');e.style.animationDuration=5+Math.random()*5+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),10500)}}
+function show(n){pages[current].classList.remove('active');current=(n+pages.length)%pages.length;void pages[current].offsetWidth;pages[current].classList.add('active');counter.textContent=(current+1)+' / '+pages.length;petals(10)}
+document.getElementById('next').onclick=()=>show(current+1);document.getElementById('prev').onclick=()=>show(current-1);
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(current+1);if(e.key==='ArrowLeft')show(current-1)});
+setInterval(()=>{if(Math.random()>.25)petals(1)},1900);
+for(let i=0;i<15;i++){let s=document.createElement('i');s.className='spark';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*95+'%';s.style.animationDelay=Math.random()*3+'s';document.querySelector('.invite').appendChild(s)}
+let ctx=null,playing=false,timer=null,index=0;const notes=[261.63,329.63,392,329.63,293.66,349.23,440,349.23],music=document.getElementById('music');
+function note(){if(!playing)return;let o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=notes[index++%notes.length];g.gain.setValueAtTime(.0001,ctx.currentTime);g.gain.exponentialRampToValueAtTime(.025,ctx.currentTime+.2);g.gain.exponentialRampToValueAtTime(.0001,ctx.currentTime+1.6);o.connect(g);g.connect(ctx.destination);o.start();o.stop(ctx.currentTime+1.7);timer=setTimeout(note,900)}
+music.onclick=async()=>{if(!playing){ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();await ctx.resume();playing=true;music.textContent='Ⅱ Pause music';music.setAttribute('aria-pressed','true');note()}else{playing=false;clearTimeout(timer);await ctx.suspend();music.textContent='♫ Play soft music';music.setAttribute('aria-pressed','false')}};
+</script>
+</body></html>
